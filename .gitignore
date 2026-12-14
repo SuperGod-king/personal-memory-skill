@@ -1,0 +1,13 @@
+# Local secrets and personal data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+memory.md
+memory-*.md
+PersonalMemory/
